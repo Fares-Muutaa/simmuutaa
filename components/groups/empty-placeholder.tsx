@@ -1,0 +1,24 @@
+import { cn } from "@/lib/utils";
+import * as React from "react";
+
+interface EmptyPlaceholderProps extends React.HTMLAttributes<HTMLDivElement> {}
+
+export function EmptyPlaceholderOld({
+  className,
+  children,
+  ...props
+}: EmptyPlaceholderProps) {
+  return (
+    <div
+      className={cn(
+        "flex min-h-[400px] flex-col items-center justify-center rounded-md border border-dashed p-8 text-center animate-in fade-in-50",
+        className,
+      )}
+      {...props}
+    >
+      <div className="mx-auto flex max-w-[420px] flex-col items-center justify-center text-center">
+        {children}
+      </div>
+    </div>
+  );
+}

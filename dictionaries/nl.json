@@ -1,0 +1,69 @@
+{
+  "server-component": {
+    "welcome": "Welcome"
+  },
+  "Hospital": {
+    "Hospital": "Система здоровья",
+    "Health System" : "Gezondheidssysteem",
+    "text": "Recente updates en meldingen",
+    "sideBarNav": {
+      "Information": "Informatie",
+      "Groups": "Groepen",
+      "Users": "Gebruikers",
+      "Settings": "Instellingen"
+      }
+  },
+  "Groups": {
+    "Header": "Groups",
+    "HeaderText" : "Create and manage Groups.",
+    "ButtonAdd" : {
+      "AddGroup" : "Add new group",
+      "Picture" : "Picture",
+      "Name" : "Name",
+      "description" : "description",
+      "Savechanges" : "Save changes"
+
+    }
+
+
+
+  },
+  "Users": {
+    "Header": "Gebruikers",
+    "HeaderText": "Gebruikers aanmaken en beheren",
+    "ButtonAddUser": {
+    "AddUser": "Nieuwe gebruiker toevoegen",
+    "email": "e-mail",
+    "firstName": "voornaam",
+    "lastName": "achternaam",
+    "password": "wachtwoord",
+    "confirmPassword": "wachtwoord bevestigen",
+    "Roles": "Rollen",
+    "Savechanges": "Wijzigingen opslaan"
+    },
+    "UserOperation": {
+      "Edit": "Bewerken",
+      "Deactivate": "Deactiveren",
+      "Delete": "Verwijderen",
+      "ConFirmDelete": "Weet u zeker dat u deze gebruiker wilt verwijderen?",
+      "ActionUndone": "Deze actie kan niet ongedaan worden gemaakt.",
+      "Cancel": "Annuleren",
+      "ConFirmDeactivate": "Weet u zeker dat u deze gebruiker wilt deactiveren?",
+      "EditTitle": "Gebruiker bewerken",
+      "SomethingWentWrong": "Er is iets misgegaan."
+      }
+  },
+  "NavabarHeader": {
+    "Hospital": "Ziekenhuis",
+    "Data Insights": "Data inzichten",
+    "Reports": "Rapporten",
+    "Documentation": "Documentatie",
+    "Support": "Ondersteuning",
+    "Inventory": "Inventaris"
+
+
+
+
+
+  }
+}

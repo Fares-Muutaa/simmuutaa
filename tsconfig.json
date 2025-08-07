@@ -1,0 +1,47 @@
+{
+  "extends": "tsconfig/nextjs.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/lib/*": [
+        "../../packages/ui/lib/*", "./lib/*"
+      ],
+      "@/hooks/*": [
+        "../../packages/ui/hooks/*", "./hooks/*"
+      ],
+      "@/pkg/*": [
+        "./pkg/*"
+      ],
+      "@/config/*": [
+        "./config/*"
+      ],
+      "@/styles/*": [
+        "./styles/*"
+      ],
+      "@/components/ui/*": [
+        "../../packages/ui/primitives/*", "./components/*"],
+      "@/*": [
+        "./*"
+      ],
+      "contentlayer/generated": ["./.contentlayer/generated"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "strictNullChecks": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".contentlayer/generated",
+    "../../../../../../../../Program Files/JetBrains/IntelliJ IDEA 2022.2.3/plugins/JavaScriptLanguage/jsLanguageServicesImpl/external/lib.es5.d.ts",
+    "../../../../../../../../Program Files/JetBrains/IntelliJ IDEA 2022.2.3/plugins/JavaScriptLanguage/jsLanguageServicesImpl/external/lib.es5.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

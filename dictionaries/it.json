@@ -1,0 +1,67 @@
+{
+  "server-component": {
+    "welcome": "Welcome"
+  },
+  "Hospital": {
+    "Hospital": "Ospedale",
+    "Health System" : "Sistema sanitario",
+    "text": "Aggiornamenti recenti e notifiche",
+    "sideBarNav": {
+      "Information": "Informazioni",
+      "Groups": "Gruppi",
+      "Users": "Utenti",
+      "Settings": "Impostazioni"
+      }
+  },
+  "Groups": {
+    "Header": "Groups",
+    "HeaderText" : "Create and manage Groups.",
+    "ButtonAdd" : {
+      "AddGroup" : "Add new group",
+      "Picture" : "Picture",
+      "Name" : "Name",
+      "description" : "description",
+      "Savechanges" : "Save changes"
+    }
+
+
+
+  },
+  "Users": {
+      "Header": "Utenti",
+      "HeaderText": "Creare e gestire utenti",
+      "ButtonAddUser": {
+      "AddUser": "Aggiungi nuovo utente",
+      "email": "email",
+      "firstName": "nome",
+      "lastName": "cognome",
+      "password": "password",
+      "confirmPassword": "conferma password",
+      "Roles": "Ruoli",
+      "Savechanges": "Salva modifiche"
+      },
+      "UserOperation": {
+        "Edit": "Modifica",
+        "Deactivate": "Disattiva",
+        "Delete": "Elimina",
+        "ConFirmDelete": "Sei sicuro di voler eliminare questo utente?",
+        "ActionUndone": "Questa azione non può essere annullata.",
+        "Cancel": "Annulla",
+        "ConFirmDeactivate": "Sei sicuro di voler disattivare questo utente?",
+        "EditTitle": "Modifica utente",
+        "SomethingWentWrong": "Qualcosa è andato storto."
+        }
+  },
+  "NavabarHeader": {
+    "Hospital": "Ospedale",
+    "Data Insights": "Intuizioni sui dati",
+    "Reports": "Rapporti",
+    "Documentation": "Documentazione",
+    "Support": "Supporto",
+    "Inventory": "Inventario"
+
+
+
+
+  }
+}

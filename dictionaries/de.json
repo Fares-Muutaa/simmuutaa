@@ -1,0 +1,70 @@
+{
+  "server-component": {
+    "welcome": "Welcome"
+  },
+  "Hospital": {
+    "Hospital": "Krankenhaus",
+    "Health System" : "Gesundheitssystem",
+    "text": "Aktuelle Updates und Benachrichtigungen",
+    "sideBarNav": {
+      "Information": "Informationen",
+      "Groups": "Gruppen",
+      "Users": "Benutzer",
+      "Settings": "Einstellungen"
+      }
+  },
+  "Groups": {
+    "Header": "Gruppen",
+    "HeaderText": "Gruppen erstellen und verwalten.",
+    "ButtonAdd" : {
+      "AddGroup" : "Add new group",
+      "Picture" : "Picture",
+      "Name" : "Name",
+      "description" : "description",
+      "Savechanges" : "Save changes"
+    }
+
+
+
+  },
+  "Users": {
+    "Header": "Benutzer",
+    "HeaderText": "Benutzer erstellen und verwalten",
+    "ButtonAddUser": {
+    "AddUser": "Neuen Benutzer hinzufügen",
+    "email": "E-Mail",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "Roles": "Rollen",
+    "Savechanges": "Änderungen speichern"
+    },
+    "UserOperation": {
+      "Edit": "Bearbeiten",
+      "Deactivate": "Deaktivieren",
+      "Delete": "Löschen",
+      "ConFirmDelete": "Möchten Sie diesen Benutzer wirklich löschen?",
+      "ActionUndone": "Diese Aktion kann nicht rückgängig gemacht werden.",
+      "Cancel": "Abbrechen",
+      "ConFirmDeactivate": "Möchten Sie diesen Benutzer wirklich deaktivieren?",
+      "EditTitle": "Benutzer bearbeiten",
+      "SomethingWentWrong": "Etwas ist schiefgelaufen."
+      }
+
+  },
+  "NavabarHeader": {
+
+    "Hospital": "Krankenhaus",
+    "Data Insights": "Daten Einblicke",
+    "Reports": "Berichte",
+    "Documentation": "Dokumentation",
+    "Support": "Unterstützung",
+    "Inventory": "Inventar"
+
+
+
+
+
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "server-component": {
+    "welcome": "Welcome"
+  },
+  "Hospital": {
+    "Hospital": "Больница",
+    "Health System" : "HСистема здоровья",
+    "text": "Последние обновления и уведомления",
+    "sideBarNav": {
+      "Information": "Информация",
+      "Groups": "Группы",
+      "Users": "Пользователи",
+      "Settings": "Настройки"
+      }
+  },
+  "Groups": {
+    "Header": "Groups",
+    "HeaderText" : "Create and manage Groups.",
+    "ButtonAdd" : {
+      "AddGroup" : "Add new group",
+      "Picture" : "Picture",
+      "Name" : "Name",
+      "description" : "description",
+      "Savechanges" : "Save changes"
+    }
+
+
+
+  },
+  "Users": {
+    "Header": "Пользователи",
+    "HeaderText": "Создание и управление пользователями",
+    "ButtonAddUser": {
+    "AddUser": "Добавить нового пользователя",
+    "email": "электронная почта",
+    "firstName": "имя",
+    "lastName": "фамилия",
+    "password": "пароль",
+    "confirmPassword": "подтвердите пароль",
+    "Roles": "Роли",
+    "Savechanges": "Сохранить изменения"
+    },
+    "UserOperation": {
+      "Edit": "Редактировать",
+      "Deactivate": "Деактивировать",
+      "Delete": "Удалить",
+      "ConFirmDelete": "Вы уверены, что хотите удалить этого пользователя?",
+      "ActionUndone": "Это действие нельзя отменить.",
+      "Cancel": "Отмена",
+      "ConFirmDeactivate": "Вы уверены, что хотите деактивировать этого пользователя?",
+      "EditTitle": "Редактирование пользователя",
+      "SomethingWentWrong": "Что-то пошло не так."
+      }
+  },
+  "NavabarHeader": {
+
+    "Hospital": "Больница",
+      "Data Insights": "Анализ данных",
+      "Reports": "Отчеты",
+      "Documentation": "Документация",
+      "Support": "Поддержка",
+      "Inventory": "Инвентарь"
+
+
+
+
+
+  }
+}
